@@ -17,3 +17,6 @@ Hier wird ein Skript zur Verfügung gestellt, das eine einfache Verwaltung von M
 Das Archiv 'Mod-Presets.tar.gz' enthält weitere Anleitungen und Informationen auf Deutsch und Englisch.
 
 Nach dem Download wird kann das Archiv mittels 'tar -xzvf Mod-Presets.tar.gz' in einem beliebigen Verzeichnis innerhalb /home/$USER/ entpackt und benutzt werden.
+
+
+'''tar -xzvf Mod-Presets.tar.gz'''
